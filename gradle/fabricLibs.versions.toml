@@ -20,3 +20,5 @@ fabric-api = { group = "net.fabricmc.fabric-api", name = "fabric-api", version.r
 fabric-kotlin = { group = "net.fabricmc", name = "fabric-language-kotlin", version.ref = "fabric-kotlin" }
 
 modmenu = { group = "com.terraformersmc", name = "modmenu", version.ref = "modmenu" }
+
+refined-storage = { group = "com.refinedmods.refinedstorage", name = "refinedstorage-fabric" }

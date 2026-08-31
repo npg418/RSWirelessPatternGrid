@@ -75,4 +75,8 @@ dependencies {
 
     implementation(neoforgeLibs.kotlinforforge)
     runtimeOnly(neoforgeLibs.configured)
+
+    implementation(neoforgeLibs.refined.storage) {
+        version { require(libs.versions.refined.storage.get()) }
+    }
 }

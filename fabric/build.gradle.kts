@@ -46,6 +46,9 @@ repositories {
     maven("https://maven.terraformersmc.com") {
         name = "Terraformers"
     }
+    maven("https://maven.shedaniel.me/") {
+        name = "Shedaniel"
+    }
 }
 
 dependencies {
@@ -62,4 +65,8 @@ dependencies {
     modImplementation(fabricLibs.fabric.kotlin)
 
     modImplementation(fabricLibs.modmenu)
+
+    modImplementation(fabricLibs.refined.storage) {
+        version { require(libs.versions.refined.storage.get()) }
+    }
 }

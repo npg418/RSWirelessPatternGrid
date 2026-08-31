@@ -75,6 +75,16 @@ sourceSets.main {
     resources.srcDir("src/generated/resources")
 }
 
+repositories {
+    maven("https://maven.pkg.github.com/refinedmods/refinedstorage2") {
+        name = "RefinedStorage"
+        credentials {
+            username = providers.gradleProperty("gpr.user").getOrElse(System.getenv("USERNAME") ?: "")
+            password = providers.gradleProperty("gpr.key").getOrElse(System.getenv("GITHUB_TOKEN") ?: "")
+        }
+    }
+}
+
 idea {
     module {
         isDownloadJavadoc = true

@@ -19,6 +19,9 @@ parchment-mapping = "2024.11.17"
 # https://maven.fabricmc.net/net/fabricmc/sponge-mixin/
 sponge-mixin = "0.15.2+mixin.0.8.7"
 
+# https://modrinth.com/mod/refined-storage/versions
+refined-storage = "2.0.9"
+
 [plugins]
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 idea-ext = { id = "org.jetbrains.gradle.plugin.idea-ext", version.ref = "idea-ext" }
@@ -32,3 +35,5 @@ idea-ext = { group = "org.jetbrains.gradle.plugin.idea-ext", name = "org.jetbrai
 
 minecraft = { group = "com.mojang", name = "minecraft", version.ref = "minecraft" }
 sponge-mixin = { group = "net.fabricmc", name = "sponge-mixin", version.ref = "sponge-mixin" }
+
+refined-storage = { group = "com.refinedmods.refinedstorage", name = "refinedstorage-common", version.ref = "refined-storage" }

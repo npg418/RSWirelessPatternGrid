@@ -16,3 +16,5 @@ configured = "7276577" # v2.6.3
 kotlinforforge = { group = "thedarkcolour", name = "kotlinforforge-neoforge", version.ref = "kotlinforforge" }
 
 configured = { group = "curse.maven", name = "configured-457570", version.ref = "configured" }
+
+refined-storage = { group = "com.refinedmods.refinedstorage", name = "refinedstorage-neoforge" }
