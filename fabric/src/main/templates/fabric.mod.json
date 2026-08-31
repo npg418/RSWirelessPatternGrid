@@ -12,13 +12,13 @@
     "main": [
       {
         "adapter": "kotlin",
-        "value": "com.npg418.examplemod.FabricMain"
+        "value": "com.npg418.refined.wirelesspatterngrid.FabricMain"
       }
     ],
     "fabric-datagen": [
       {
         "adapter": "kotlin",
-        "value": "com.npg418.examplemod.datagen.ExampleModDataGenerator"
+        "value": "com.npg418.refined.wirelesspatterngrid.datagen.WirelessPatternGridDataGenerator"
       }
     ]
   },

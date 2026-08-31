@@ -24,7 +24,7 @@ dependencyResolutionManagement {
 
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
-rootProject.name = "ExampleMod"
+rootProject.name = "RSWirelessPatternGrid"
 
 includeBuild("build-logic")
 
